@@ -115,7 +115,7 @@ Za najbolje testiranje ovog slučaja, preporučuje se:
 | FR-10   | Bljeskajuća LED-ica (plava) kao indikacija alarmnog stanja zbog blizine predmeta.                       |
 | FR-11   | Testiranje istovremenog okidanja svih prekida i provjera hijerarhije prioriteta.                        |
 
-## 5. <a name="zakljucak"></a>Zakljucak
+## 5. <a name="Zaključak"></a>Zakljucak
 
 Prekidi (interrupti) su ključni mehanizam u embedded sustavima jer omogućuju:
 
