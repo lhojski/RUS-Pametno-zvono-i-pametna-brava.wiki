@@ -1,4 +1,4 @@
-# 🚦 Arduino Interrupt Priority System
+# 🚦 Sustav za upravljanje prekidima
 
 **Sustav za upravljanje višestrukim prekidima s prioritetima na Arduino Mega 2560**
 
