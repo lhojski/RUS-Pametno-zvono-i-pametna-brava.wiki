@@ -25,8 +25,20 @@ Sustav demonstrira upravljanje prekidima s različitim prioritetima koristeći:
 | Potenciometar    | 1        | A0                  |
 | Otpornik 220Ω    | 1        | -                   |
 
-## 3. Shema spojeva
-![Shema spojeva](https://example.com/vas-dijagram-spojeva.png)
+## 3. Tablica funkcionalnosti
+
+| ID     | Description |
+|--------|-------------|
+| FR-1   | System must detect button presses (BUTTON0, BUTTON1, BUTTON2) and activate corresponding LEDs |
+| FR-2   | Button interrupts must have defined priorities: INT0 - High, INT1 - Medium, INT2 - Low |
+| FR-3   | System must ignore multiple signals caused by mechanical button bouncing (implement debounce mechanism) |
+| FR-4   | TIMER1 must generate interrupt every 1 second and briefly turn on Timer LED |
+| FR-5   | System must measure distance using HC-SR04 sensor |
+| FR-6   | If measured distance is less than 100 cm, Sensor LED must blink every 200 ms |
+| FR-7   | If pulseIn() returns invalid result, system must ignore the reading |
+| FR-8   | If multiple interrupts occur simultaneously, following priority must be enforced: TIMER1 > INT0 > INT1 > INT2 > sensor |
+| FR-9   | Implementation must use millis() instead of delay() where possible |
+| FR-10  | Each LED must have separate blinking function within its corresponding ISR routine |
 
 ## 4. Opis rješenja
 
