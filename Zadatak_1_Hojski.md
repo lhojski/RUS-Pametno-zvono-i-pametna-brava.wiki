@@ -47,7 +47,7 @@ Sustav demonstrira obradu višestrukih prekida s različitim prioritetima korist
 
 ## <a name="slika-spojeva"></a> 3. Slika spojeva
 
-![Wiring Diagram](Prekidi.png)
+![Wiring Diagram](Zadatak_1_Hojski/Prekidi.png)
 
 ## 4. <a name="opis-rjesenja"></a>Opis rješenja
 
