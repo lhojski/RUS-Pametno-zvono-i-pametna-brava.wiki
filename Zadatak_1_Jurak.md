@@ -70,5 +70,3 @@ Projekt uspješno demonstrira:
 - Ispravnu obradu višestrukih prekida
 - Vizualnu povratnu informaciju kroz LED diodu
 - Rad s analognim ulazom (potenciometar)
-
-[Povezava na Wokwi simulaciju](https://wokwi.com/projects/vas-link)
