@@ -78,7 +78,10 @@ Sustav demonstrira upravljanje prekidima s različitim prioritetima koristeći:
 2. Istovremeni pritisci - provjera prioriteta (INT0 > INT1 > INT5)
 3. Promjena potenciometra - provjera očitanja svakih 500ms
 
-## 5. Zaključak
+## 5. Shema spojeva
+![Shema spojeva](https://github.com/lhojski/RUS-Pametno-zvono-i-pametna-brava/blob/main/Zad_1_Jurak/Shema.png)
+
+## 6. Zaključak
 Projekt uspješno demonstrira:
 - Upravljanje prekidima s različitim prioritetima
 - Ispravnu obradu višestrukih prekida
