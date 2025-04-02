@@ -99,7 +99,7 @@ Za najbolje testiranje ovog slučaja, preporučuje se:
 
 
 
-## Tablica funkcionalnosti
+### 4.3. Tablica funkcionalnosti
 
 | ID      | Opis funkcionalnosti                                                                                     |
 |---------|---------------------------------------------------------------------------------------------------------|
