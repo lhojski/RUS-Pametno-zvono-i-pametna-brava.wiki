@@ -42,22 +42,36 @@ Sustav demonstrira upravljanje prekidima s različitim prioritetima koristeći:
 
 ## 4. Opis rješenja
 
-### Funkcionalnosti:
-1. **INT0 (pin 2)** - najviši prioritet
-   - Pritisak tipkala odmah pali LED
-   - Serial ispis: "INT0 prekid"
+### 4.1 Arhitektura sustava
+* Sustav koristi sljedeću logiku upravljanja prekidima:
+* Hierarhija prioriteta: INT0 > INT1 > Timer1 > INT5
+* Mehanizam preklapanja: Visoki prioriteti mogu prekinuti niže
+* Zaštita resursa: Korištenje volatile varijabli i kritičnih sekcija
 
-2. **INT1 (pin 3)** - srednji prioritet
-   - Pritisak tipkala pali LED
-   - Serial ispis: "INT1 prekid"
+### 4.2 Detalji implementacije
+* INT0 (pin 2) - Najviši prioritet
+ > Aktivira se padajućom ivicom
+ > Trenutno pali LED (pin 13)
+ > Sadrži kratku simulaciju obrade (500 iteracija petlje)
+ > Ispisuje status na Serial Monitor
+* INT1 (pin 3) - Srednji prioritet
+ > Aktivira se padajućom ivicom
+ > Pali LED na 300ms
+ > Sadrži zaštitu od preklapanja Serial komunikacije
+* Timer prekid
+ > Konfiguracija Timer1:
+ > CTC mod (Clear Timer on Compare)
+ > Preddjelitelj 1024
+ > Prekid svakih 500ms
+* Obrada senzora
+ > Očitavanje potenciometra u Timer ISR-u
+ > Zaštita očitanja semaforom
+ > Ispis vrijednosti na Serial Monitor
 
-3. **INT5 (pin 18)** - najniži prioritet
-   - Pritisak tipkala pali LED i uzrokuje 3x treptanje
-   - Serial ispis: "INT5 prekid"
-
-4. **Timer1** 
-   - Očitava potenciometar svakih 500ms
-   - Serial ispis: "Vrijednost senzora: X"
+### 4.3 Upravljanje LED diodom
+* Globalno stanje: volatile bool ledState
+* Kontrola u glavnoj petlji:
+* Automatsko gašenje nakon obrade
 
 ### Testni scenariji:
 1. Pojedinačni pritisci tipkala - provjera odgovora LED i Serial ispisa
