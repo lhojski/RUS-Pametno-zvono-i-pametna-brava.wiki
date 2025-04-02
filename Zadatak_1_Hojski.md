@@ -107,7 +107,7 @@ Za najbolje testiranje ovog slučaja, preporučuje se:
 | FR-2    | Detekcija pritiska na tipkala (INT0, INT1, INT2) i generiranje prekida.                                 |
 | FR-3    | Mjerenje udaljenosti pomoću HC-SR04 senzora i generiranje prekida ako je udaljenost manja od 100 cm.   |
 | FR-4    | Konfiguracija Timer1 za generiranje prekida svake sekunde (najviši prioritet).                         |
-| FR-5    | Obrada prekida prema prioritetima: Timer > INT0 > INT1 > INT2 > senzor udaljenosti.                    |
+| FR-5    | Obrada prekida prema prioritetima: Timer1 > INT0 > INT1 > INT2 > senzor udaljenosti.                    |
 | FR-6    | Vizualizacija aktivnih prekida pomoću odgovarajućih LED-ica.                                           |
 | FR-7    | Debounce mehanizam za tipkala kako bi se izbjeglo višestruko okidanje prekida.                         |
 | FR-8    | Serial komunikacija za ispisivanje poruka o aktivnim prekidima.                                         |
