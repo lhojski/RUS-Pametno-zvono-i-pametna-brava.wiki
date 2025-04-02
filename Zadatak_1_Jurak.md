@@ -1,16 +1,4 @@
 # Sustav za upravljanje prekidima - Zadatak 1
-<span style="background-color: #444; color: white; padding: 4px 8px; border-radius: 4px;">
-  Platform
-</span>
-<span style="background-color: #007bff; color: white; padding: 4px 8px; border-radius: 4px;">
-  Arduino Mega 2560
-</span>
-<span style="background-color: #444; color: white; padding: 4px 8px; border-radius: 4px;">
-  Visualization
-</span>
-<span style="background-color: #a6a600; color: white; padding: 4px 8px; border-radius: 4px;">
-  3 LEDs (RGB)
-</span>
 
 ## 📖 Sadržaj
 1. [Opis zadatka](#1-opis-zadatka)
