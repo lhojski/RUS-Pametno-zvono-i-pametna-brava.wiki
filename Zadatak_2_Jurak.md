@@ -1,4 +1,6 @@
 # 💤 Sustav za upravljanje potrošnjom energije na Arduino Mega 2560
+![Arduino Mega Compatible](https://img.shields.io/badge/Platform-Arduino_Mega_2560-blue)
+![LED Visualization](<https://img.shields.io/badge/Visualization-1_LEDs_(RGB)-yellowgreen>)
 
 ## 📖 Sadržaj
 1. [Opis zadatka](#1-opis-zadatka)  
