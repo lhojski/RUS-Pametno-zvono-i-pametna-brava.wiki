@@ -145,4 +145,22 @@ Sustav demonstrira napredne tehnike upravljanja potrošnjom energije kroz cikli�
    - Udaljeni monitoring opreme
    - Sustavi za uštedu energije u postrojenjima
 
+# Tablica funkcionalnosti - Upravljanje potrošnjom energije
+
+## 📋 Specifikacija zahtjeva
+
+| ID     | Opis funkcionalnosti | Tehnička implementacija | Način provjere |
+|--------|----------------------|-------------------------|----------------|
+| **FR-1** | Sustav mora ući u sleep mode nakon 5 sekundi treptanja LED diode | `activePhase()` s 5 iteracija po 500ms | Vizualna provjera LED + Serial monitor |
+| **FR-2** | Buđenje sustava isključivo eksternim prekidom (tipkalo na INT0) | `attachInterrupt()` na pin 2 (FALLING edge) | Test pritiskom tipkala u sleep modu |
+| **FR-3** | Korištenje POWER_DOWN moda za maksimalnu uštedu energije | `set_sleep_mode(SLEEP_MODE_PWR_DOWN)` | Mjerenje struje u sleep stanju |
+| **FR-4** | Deaktivacija nepotrebnih periferija tijekom sleepa | `power_adc/spi/twi_disable()` | Serial ispis prije ulaska u sleep |
+| **FR-5** | Brzo buđenje (<100ms) nakon detekcije prekida | Optimizirana ISR rutina (`wakeUp()`) | Mjerenje vremena odziva |
+| **FR-6** | Stabilan rad kroz više ciklusa spavanja/buđenja | Upravljanje stanjima `sleepMode` i `interrupted` | Dugi test (10+ ciklusa) |
+| **FR-7** | Jasna indikacija stanja putem serijske komunikacije | Serial poruke u svim prijelazima stanja | Promatranje Serial Monitora |
+| **FR-8** | Vizualna potvrda aktivnog stanja (5 treptaja LED) | Precizno timing kontrola u `activePhase()` | Stoperica + vizualna inspekcija |
+| **FR-9** | Korištenje neblokirajućih vremenskih funkcija | `millis()` umjesto `delay()` gdje je moguće | Analiza koda |
+| **FR-10** | Sigurno upravljanje prekidima | `detachInterrupt()` nakon buđenja | Test višestrukog buđenja |
+
+
 [🛠️ Wokwi Simulator](https://wokwi.com/projects/427682038534259713)
