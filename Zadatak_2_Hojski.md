@@ -49,7 +49,7 @@ Sustav demonstrira korištenje sleep modova za smanjenje potrošnje energije:
 
 [Ovdje možete vidjeti simulaciju zadatka rješenu preko platforme wokwi](https://wokwi.com/projects/427675671903754241)
 
-- Kôd koristi tri glavna dijela:
+Kôd koristi tri glavna dijela:
 
 - Aktivni period: LED trepće 5 puta uz ispis poruka u Serial monitor.
 
