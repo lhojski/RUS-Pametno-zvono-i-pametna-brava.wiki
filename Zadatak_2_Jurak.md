@@ -145,4 +145,4 @@ Sustav demonstrira napredne tehnike upravljanja potrošnjom energije kroz cikli�
    - Udaljeni monitoring opreme
    - Sustavi za uštedu energije u postrojenjima
 
-[[🛠️ Wokwi Simulator](https://wokwi.com/projects/new/arduino-mega)](#)
+[🛠️ Wokwi Simulator](https://wokwi.com/projects/427682038534259713)
