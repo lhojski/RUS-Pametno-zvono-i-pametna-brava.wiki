@@ -1,6 +1,6 @@
 # 📍 Pametno zvono i pametna brava s Arduino-om  
 
-Tehničko veleučilište u Zagrebu
+### Tehničko veleučilište u Zagrebu
 
 ---
 
