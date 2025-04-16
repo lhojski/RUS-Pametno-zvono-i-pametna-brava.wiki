@@ -1,4 +1,4 @@
-# 📍 Pametno zvono i pametna brava s Arduino-om  
+# 📍 Pametno zvono i pametna brava s ESP32
 
 ### Tehničko veleučilište u Zagrebu
 
