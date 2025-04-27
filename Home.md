@@ -5,13 +5,15 @@
 ---
 
 ## 📖 Kratki opis  
-Projekt kombinira **pametno zvono** i **pametnu bravu s daljinskim upravljanjem**. Koristi se Arduino za osnovnu funkcionalnost.
+Projekt kombinira **pametno zvono** i **pametnu bravu s daljinskim upravljanjem**. Koristi se ESP32 za osnovnu funkcionalnost.
 
 Ključne značajke:  
 ✅ Detekcija pokreta i automatsko osvjetljenje  
-✅ Notifikacije na mobilni uredaj prilikom zvonenja  
+✅ Notifikacije na mobilni uredaj prilikom zvonenja i detekcije pokreta
 ✅ Daljinsko otključavanje preko Wi-Fi-a  
-
+✅ Otključavanje pomoću keypada
+✅ Automatsko zaključavanje nakon unaprijed zadanog vremena
+✅ Očuvanje energije prilikom nekorištenja     
 ---
 
 ## 👥 Članovi tima  
