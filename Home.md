@@ -7,6 +7,8 @@
 ## 📖 Kratki opis  
 Projekt kombinira **pametno zvono** i **pametnu bravu s daljinskim upravljanjem**. Koristi se ESP32 za osnovnu funkcionalnost.
 
+[Simulacija u wokwi okruzenju](https://wokwi.com/projects/429053956552990721)
+
 #### Ključne značajke:  
 ✅ Detekcija pokreta i automatsko osvjetljenje  
 
