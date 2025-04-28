@@ -5,7 +5,7 @@
 ---
 
 ## 📖 Kratki opis  
-Projekt kombinira **pametno zvono** i **pametnu bravu s daljinskim upravljanjem**. Koristi se ESP32 za osnovnu funkcionalnost.
+Projekt kombinira **pametno zvono** i **pametnu bravu s daljinskim upravljanjem**. Koristi se ESP32 za osnovnu funkcionalnost. Kako bi se koritstila funkcija daljinskog otključavanja potrebno je napraviti blynk račun i pripremiti dashboard sa tipkom i labelom te unijeti podatke dashboarda na pripadajuće mjesto u kodu.
 
 [Simulacija u wokwi okruzenju](https://wokwi.com/projects/429053956552990721)
 
